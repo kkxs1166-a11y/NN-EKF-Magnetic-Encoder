@@ -1,0 +1,21 @@
+seed: 42
+
+data:
+  num_sequences: 512
+  sequence_length: 200
+  sampling_frequency: 10000
+  signal_frequency: 50.0
+
+training:
+  batch_size: 32
+  epochs: 3
+  learning_rate: 0.001
+  weight_decay: 0.00001
+
+model:
+  d_model: 128
+  transformer_layers: 2
+  attention_heads: 8
+  dropout: 0.1
+
+note: "This configuration is simplified for demonstration and is not the full experimental setting used in the manuscript."
